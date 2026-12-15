@@ -20,3 +20,17 @@ button{font-family:inherit}button:focus-visible,a:focus-visible{outline:2px soli
 .dd-nl[aria-current="page"]::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;background:var(--dd-ember);box-shadow:0 0 18px 2px var(--dd-ember)}
 .dd-nl.dd-doom{color:var(--dd-ember)}
 @media (max-width:720px){.dd-bar{padding:0 16px;gap:12px}.dd-brand span{display:none}}
+
+/* Mobile comfort pass */
+@media (max-width:720px){
+body{-webkit-tap-highlight-color:transparent}
+.dd-bar{height:60px;padding:0 12px;gap:10px}
+.dd-nl{height:60px;padding:0 10px;font-size:14px}
+.dd-nl .dd-n{font-size:9px}
+.dd-nav{scrollbar-width:none}
+.dd-nav::-webkit-scrollbar{display:none}
+.phase-grid{grid-template-columns:1fr !important}
+.heroes-grid{grid-template-columns:repeat(2,1fr) !important;gap:12px !important}
+.uni-grid{gap:10px !important}
+.uni-grid button{font-size:16px !important;padding:8px !important}
+}

@@ -44,6 +44,7 @@ What exists today, page by page (audit date 2026-12-15). Status: ✅ shipped · 
 
 ## Cross-cutting
 - ✅ Zero-dependency, works from `file://`, Google Fonts with system fallback.
+- ✅ Mobile-responsive (≤720px): fluid headings, stacked journey phase timeline, 2-column hero grid, compact header/nav, scroll-snapping poster rail (see CHANGELOG). Desktop layout unchanged.
 - ✅ Shared header on every page (provided design, 2026-12-15): amber hazard stripe, compass brand mark + DOOMSDAY wordmark, numbered tabs 01–06 with ember active-tab underline and `aria-current="page"`, ember warning-icon Doom tab; Space Grotesk/Space Mono header fonts (page body fonts unchanged). Styles in `style.css` (`.dd-*` classes). ⚠️ Markup still hand-duplicated per page (shared-shell extraction remains ROADMAP Step 3); footer/disclaimer still homepage-only (F-09).
 - ✅ Keyboard-focus outline site-wide (`style.css:2`); buttons are real `<button>`s.
 - ❌ No `<noscript>` fallback, favicon, meta description/OG, deep links, or tests (F-03/F-05/F-08/F-17).

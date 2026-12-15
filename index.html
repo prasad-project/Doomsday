@@ -25,10 +25,10 @@
 </nav>
 </header>
 
-<header style="position:relative;overflow:hidden;min-height:760px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 35%,#123A27 0%,#0A0C0B 65%)">
+<header style="position:relative;overflow:hidden;min-height:clamp(560px,92vh,760px);display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 35%,#123A27 0%,#0A0C0B 65%)">
 <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;padding:72px 24px">
 <div style="font-size:13px;letter-spacing:6px;color:#C9CFD4">THE ROAD TO DOOMSDAY</div>
-<h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(88px,17vw,232px);line-height:0.9;letter-spacing:8px;color:#E4E8EA;text-shadow:0 0 60px rgba(53,208,127,0.45)">DOOMSDAY</h1>
+<h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(54px,17vw,232px);line-height:0.9;letter-spacing:8px;color:#E4E8EA;text-shadow:0 0 60px rgba(53,208,127,0.45)">DOOMSDAY</h1>
 <p style="margin:0;font-size:18px;line-height:1.6;color:#C9CFD4;max-width:620px">Explore the movies. Discover the connections. Understand the heroes. Prepare for the ultimate collision.</p>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px">
 <sc-for list="{{ clock }}" as="c">
@@ -46,7 +46,7 @@
 </header>
 
 <section style="padding:80px 5%;display:flex;flex-direction:column;gap:32px">
-<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:52px;letter-spacing:2px">Three universes colliding</h2>
+<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(34px,9vw,52px);letter-spacing:2px">Three universes colliding</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
 <a href="universe.html" style="padding:32px;border-radius:14px;border:1px solid #2F7A55;background:linear-gradient(160deg,#10281D,#0E1110);color:#EDF1EE"><div style="font-family:'Bebas Neue',sans-serif;font-size:34px">MCU Universe</div><div style="font-size:14px;color:#C3CCC6">Avengers · New Avengers · Wakanda · Loki</div></a>
 <a href="universe.html" style="padding:32px;border-radius:14px;border:1px solid #8A7A2E;background:linear-gradient(160deg,#272310,#0E1110);color:#EDF1EE"><div style="font-family:'Bebas Neue',sans-serif;font-size:34px">X-Men Universe</div><div style="font-size:14px;color:#C3CCC6">Professor X · Magneto · Cyclops</div></a>
@@ -55,7 +55,7 @@
 </section>
 
 <section style="padding:0 5% 80px;display:flex;flex-direction:column;gap:32px">
-<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:52px;letter-spacing:2px">Featured movies</h2>
+<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(34px,9vw,52px);letter-spacing:2px">Featured movies</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px">
 <sc-for list="{{ films }}" as="f">
 <a href="journey.html" style="display:block;padding:8px;border-radius:14px;background:linear-gradient(135deg,#E8ECEE,#5B6368 35%,#C9CFD4 55%,#3B4246)">
@@ -70,16 +70,16 @@
 </div>
 </section>
 
-<section style="padding:0 5% 80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px">
+<section style="padding:0 5% 80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:48px">
 <div style="display:flex;flex-direction:column;gap:18px">
-<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:44px">Important characters</h2>
+<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(30px,8vw,44px)">Important characters</h2>
 <a href="heroes.html" style="padding:18px 0;border-bottom:1px solid #222824">Steve Rogers · The Avengers</a>
 <a href="heroes.html" style="padding:18px 0;border-bottom:1px solid #222824">Thor · The Avengers</a>
 <a href="heroes.html" style="padding:18px 0;border-bottom:1px solid #222824">Reed Richards · Fantastic Four</a>
 <a href="doom.html" style="padding:18px 0;border-bottom:1px solid #222824">Victor von Doom · The villain</a>
 </div>
 <div style="display:flex;flex-direction:column;gap:18px">
-<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:44px">Official announcements</h2>
+<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(30px,8vw,44px)">Official announcements</h2>
 <div style="padding:18px 0;border-bottom:1px solid #222824"><div style="font-size:12px;color:#35D07F">RELEASE</div>Avengers: Doomsday opens December 18, 2026</div>
 <div style="padding:18px 0;border-bottom:1px solid #222824"><div style="font-size:12px;color:#35D07F">CAST</div>Disney+ publishes its character guide, team by team</div>
 <div style="padding:18px 0;border-bottom:1px solid #222824"><div style="font-size:12px;color:#35D07F">NEXT</div>Avengers: Secret Wars is dated December 17, 2027</div>

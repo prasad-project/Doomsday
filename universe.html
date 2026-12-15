@@ -27,7 +27,7 @@
 <div style="padding:56px 5%;display:flex;flex-direction:column;align-items:center;text-align:center">
 <h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(44px,12vw,72px);letter-spacing:3px">Multiverse Connections</h1>
 <p style="margin:8px 0 40px;color:#AAB3AD">Conceptual relationship map, not a confirmed plot explanation. Select a universe.</p>
-<div style="width:100%;max-width:1100px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div class="uni-grid" style="width:100%;max-width:1100px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
 <sc-for list="{{ nodes }}" as="n">
 <button onClick="{{ n.pick }}" style="aspect-ratio:1;max-width:260px;width:100%;justify-self:center;border-radius:50%;border:{{ n.border }};background:{{ n.bg }};color:#EDF1EE;font-family:'Bebas Neue',sans-serif;font-size:clamp(18px,2.6vw,36px);cursor:pointer;padding:12px">{{ n.name }}</button>
 </sc-for>
