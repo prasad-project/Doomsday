@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doctor Doom</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="background:#0A0C0B;color:#EDF1EE;font-family:Inter,sans-serif;min-height:100vh">
+<div class="dd-hazard" aria-hidden="true"></div>
+<header class="dd-bar">
+<a class="dd-brand" href="index.html" aria-label="Doomsday home"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#ff5a36" stroke-width="2"/><path d="M18 5v3M31 18h-3M18 31v-3M5 18h3" stroke="#6f6b63" stroke-width="2"/><path d="M18 18V8" stroke="#ece9e2" stroke-width="2.5" stroke-linecap="round"/><path d="M18 18l7 4" stroke="#ff5a36" stroke-width="2.5" stroke-linecap="round"/><circle cx="18" cy="18" r="2.5" fill="#ece9e2"/></svg><span>DOOMSDAY</span></a>
+<nav class="dd-nav" aria-label="Primary">
+<a class="dd-nl" href="index.html"><span class="dd-n">01</span>Home</a>
+<a class="dd-nl" href="journey.html"><span class="dd-n">02</span>Journey</a>
+<a class="dd-nl" href="heroes.html"><span class="dd-n">03</span>Heroes</a>
+<a class="dd-nl" href="universe.html"><span class="dd-n">04</span>Universes</a>
+<a class="dd-nl dd-doom" href="doom.html" aria-current="page"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5L13 12H1z" fill="none" stroke="#ff5a36" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 5.5v3" stroke="#ff5a36" stroke-width="1.6"/></svg>Doom</a>
+<a class="dd-nl" href="watchlist.html"><span class="dd-n">06</span>Watchlist</a>
+</nav>
+</header>
+<header style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:64px 5%;background:radial-gradient(ellipse at 80% 40%,#153D2A,#0A0C0B 65%)">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:20px">
+<div style="font-size:13px;letter-spacing:6px;color:#35D07F">THE VILLAIN</div>
+<h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(72px,10vw,150px);line-height:0.92">Victor<br>von Doom</h1>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#C9CFD4;max-width:560px">Scientist, sorcerer and ruler of Latveria in the comics. Played in Avengers: Doomsday by Robert Downey Jr.</p>
+</div>
+<div role="img" aria-label="Doom portrait artwork" style="flex:1 1 360px;max-width:520px;width:100%;aspect-ratio:3/4;border-radius:14px;border:6px solid #8A949A;box-sizing:border-box;background:url(assets/doom.jpg) center/cover,radial-gradient(ellipse at 50% 40%,#1F5C3D,#111A15 70%)"></div>
+</header>
+<section style="padding:56px 5%;display:flex;flex-wrap:wrap;gap:32px">
+<div style="flex:1 1 420px;padding:32px;border-radius:16px;border:1px solid #6B757A;background:#121517;display:flex;flex-direction:column;gap:20px;line-height:1.7">
+<div style="align-self:flex-start;padding:6px 12px;border-radius:99px;background:#C9CFD4;color:#0A0C0B;font-size:12px;font-weight:700">COMIC-BOOK CANON</div>
+<div><b>Background.</b> First appeared in Fantastic Four #5 (1962), created by Stan Lee and Jack Kirby.</div>
+<div><b>Powers and intellect.</b> Genius inventor, armour, and command of sorcery.</div>
+<div><b>Reed Richards.</b> Former university peers whose rivalry drives many stories.</div>
+<div><b>Worth reading.</b> Fantastic Four #5, Books of Doom, Secret Wars (2015).</div>
+</div>
+<div style="flex:1 1 420px;padding:32px;border-radius:16px;border:1px solid #35D07F;background:#101A14;display:flex;flex-direction:column;gap:20px;line-height:1.7">
+<div style="align-self:flex-start;padding:6px 12px;border-radius:99px;background:#35D07F;color:#06130C;font-size:12px;font-weight:700">CONFIRMED MCU</div>
+<div><b>Introduction.</b> Brief appearance in the credits of The Fantastic Four: First Steps (2025).</div>
+<div><b>Doomsday role.</b> The lead villain of the film.</div>
+<div><b>Actor.</b> Robert Downey Jr.</div>
+<div><b>Watch first.</b> The Fantastic Four: First Steps.</div>
+</div>
+</section>
+<section style="margin:0 5% 72px;padding:28px 32px;border-radius:16px;border:1px dashed #B79CF0;line-height:1.7">
+<div style="font-size:12px;font-weight:700;color:#B79CF0">FAN THEORY · NOT CONFIRMED</div>
+<p style="margin:10px 0 0">Is there a story link between this Doom and Tony Stark, given the shared actor? Treat every answer as speculation until the film is out.</p>
+</section>
+</div>
+</template>
+<script src="js/app.js"></script>
+<script src="js/doom.js"></script>
+</body>
+</html>

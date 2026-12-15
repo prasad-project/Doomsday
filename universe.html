@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universe Map</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="background:#0A0C0B;color:#EDF1EE;font-family:Inter,sans-serif;min-height:100vh">
+<div class="dd-hazard" aria-hidden="true"></div>
+<header class="dd-bar">
+<a class="dd-brand" href="index.html" aria-label="Doomsday home"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#ff5a36" stroke-width="2"/><path d="M18 5v3M31 18h-3M18 31v-3M5 18h3" stroke="#6f6b63" stroke-width="2"/><path d="M18 18V8" stroke="#ece9e2" stroke-width="2.5" stroke-linecap="round"/><path d="M18 18l7 4" stroke="#ff5a36" stroke-width="2.5" stroke-linecap="round"/><circle cx="18" cy="18" r="2.5" fill="#ece9e2"/></svg><span>DOOMSDAY</span></a>
+<nav class="dd-nav" aria-label="Primary">
+<a class="dd-nl" href="index.html"><span class="dd-n">01</span>Home</a>
+<a class="dd-nl" href="journey.html"><span class="dd-n">02</span>Journey</a>
+<a class="dd-nl" href="heroes.html"><span class="dd-n">03</span>Heroes</a>
+<a class="dd-nl" href="universe.html" aria-current="page"><span class="dd-n">04</span>Universes</a>
+<a class="dd-nl dd-doom" href="doom.html"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5L13 12H1z" fill="none" stroke="#ff5a36" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 5.5v3" stroke="#ff5a36" stroke-width="1.6"/></svg>Doom</a>
+<a class="dd-nl" href="watchlist.html"><span class="dd-n">06</span>Watchlist</a>
+</nav>
+</header>
+<div style="padding:56px 5%;display:flex;flex-direction:column;align-items:center;text-align:center">
+<h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(44px,12vw,72px);letter-spacing:3px">Multiverse Connections</h1>
+<p style="margin:8px 0 40px;color:#AAB3AD">Conceptual relationship map, not a confirmed plot explanation. Select a universe.</p>
+<div style="width:100%;max-width:1100px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<sc-for list="{{ nodes }}" as="n">
+<button onClick="{{ n.pick }}" style="aspect-ratio:1;max-width:260px;width:100%;justify-self:center;border-radius:50%;border:{{ n.border }};background:{{ n.bg }};color:#EDF1EE;font-family:'Bebas Neue',sans-serif;font-size:clamp(18px,2.6vw,36px);cursor:pointer;padding:12px">{{ n.name }}</button>
+</sc-for>
+</div>
+<svg viewBox="0 0 1100 160" preserveAspectRatio="none" aria-hidden="true" style="width:100%;max-width:1100px;height:160px">
+<path d="M180 0 C180 100 550 60 550 160 M550 0 L550 160 M920 0 C920 100 550 60 550 160" fill="none" stroke="#35D07F" stroke-width="2" stroke-dasharray="8 8"></path>
+</svg>
+<a href="doom.html" style="padding:24px 20px;max-width:100%;box-sizing:border-box;text-align:center;border-radius:16px;border:2px solid #35D07F;background:#10281D;box-shadow:0 0 60px rgba(53,208,127,0.35);color:#EDF1EE"><div style="font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,8vw,44px)">Avengers: Doomsday</div><div style="font-size:14px;color:#C3CCC6">The crossover destination</div></a>
+</div>
+<section style="margin:0 5% 72px;padding:32px;border-radius:16px;border:1px solid #2B332E;background:#111513;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;line-height:1.7">
+<div><div style="font-size:12px;letter-spacing:2px;color:#35D07F">CHARACTERS</div><p style="margin:8px 0 0">{{ u.who }}</p></div>
+<div><div style="font-size:12px;letter-spacing:2px;color:#35D07F">WATCH</div><p style="margin:8px 0 0">{{ u.watch }}</p></div>
+<div><div style="font-size:12px;letter-spacing:2px;color:#35D07F">CONNECTION</div><p style="margin:8px 0 0">{{ u.link }}</p></div>
+</section>
+</div>
+</template>
+<script src="js/app.js"></script>
+<script src="js/universe.js"></script>
+</body>
+</html>

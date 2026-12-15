@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watchlist</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="background:#0A0C0B;color:#EDF1EE;font-family:Inter,sans-serif;min-height:100vh">
+<div class="dd-hazard" aria-hidden="true"></div>
+<header class="dd-bar">
+<a class="dd-brand" href="index.html" aria-label="Doomsday home"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#ff5a36" stroke-width="2"/><path d="M18 5v3M31 18h-3M18 31v-3M5 18h3" stroke="#6f6b63" stroke-width="2"/><path d="M18 18V8" stroke="#ece9e2" stroke-width="2.5" stroke-linecap="round"/><path d="M18 18l7 4" stroke="#ff5a36" stroke-width="2.5" stroke-linecap="round"/><circle cx="18" cy="18" r="2.5" fill="#ece9e2"/></svg><span>DOOMSDAY</span></a>
+<nav class="dd-nav" aria-label="Primary">
+<a class="dd-nl" href="index.html"><span class="dd-n">01</span>Home</a>
+<a class="dd-nl" href="journey.html"><span class="dd-n">02</span>Journey</a>
+<a class="dd-nl" href="heroes.html"><span class="dd-n">03</span>Heroes</a>
+<a class="dd-nl" href="universe.html"><span class="dd-n">04</span>Universes</a>
+<a class="dd-nl dd-doom" href="doom.html"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5L13 12H1z" fill="none" stroke="#ff5a36" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 5.5v3" stroke="#ff5a36" stroke-width="1.6"/></svg>Doom</a>
+<a class="dd-nl" href="watchlist.html" aria-current="page"><span class="dd-n">06</span>Watchlist</a>
+</nav>
+</header>
+<main style="max-width:1080px;margin:0 auto;padding:56px 24px 72px;display:flex;flex-direction:column;gap:24px">
+<h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:72px;letter-spacing:3px">Your Watch Journey</h1>
+<div style="padding:28px;border-radius:16px;border:1px solid #2B332E;background:#111513;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:baseline"><div style="font-family:'Bebas Neue',sans-serif;font-size:56px;color:#35D07F">{{ pct }} complete</div><div style="color:#AAB3AD">{{ count }}</div></div>
+<div style="height:10px;border-radius:99px;background:#252B27;overflow:hidden"><div style="height:100%;width:{{ pct }};background:#35D07F"></div></div>
+<div style="font-weight:600">Resume: {{ next }}</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<sc-for list="{{ tabs }}" as="t">
+<button onClick="{{ t.pick }}" style="min-height:44px;padding:0 20px;border-radius:99px;border:1px solid #6B757A;background:{{ t.bg }};color:{{ t.fg }};font-weight:600;cursor:pointer">{{ t.label }}</button>
+</sc-for>
+</div>
+<sc-for list="{{ rows }}" as="r">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:16px 20px;border-radius:12px;border:1px solid #252B27;background:#0F1311">
+<div style="flex:1 1 260px"><div style="font-weight:700">{{ r.t }}</div><div style="font-size:12px;color:#AAB3AD">{{ r.meta }}</div></div>
+<button onClick="{{ r.later }}" style="min-height:44px;padding:0 16px;border-radius:6px;border:1px solid #6B757A;background:transparent;color:#EDF1EE;cursor:pointer">{{ r.laterLabel }}</button>
+<button onClick="{{ r.watch }}" style="min-height:44px;min-width:150px;border-radius:6px;border:1px solid #35D07F;background:{{ r.bg }};color:{{ r.fg }};font-weight:700;cursor:pointer">{{ r.watchLabel }}</button>
+</div>
+</sc-for>
+</main>
+</div>
+</template>
+<script src="js/app.js"></script>
+<script src="js/watchlist.js"></script>
+</body>
+</html>
