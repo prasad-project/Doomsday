@@ -24,13 +24,22 @@ button{font-family:inherit}button:focus-visible,a:focus-visible{outline:2px soli
 /* Mobile comfort pass */
 @media (max-width:720px){
 body{-webkit-tap-highlight-color:transparent}
-.dd-bar{height:60px;padding:0 12px;gap:10px}
-.dd-nl{height:60px;padding:0 10px;font-size:14px}
-.dd-nl .dd-n{font-size:9px}
-.dd-nav{scrollbar-width:none}
-.dd-nav::-webkit-scrollbar{display:none}
+/* Header: brand row on top, all six tabs visible in a second row (no sideways scrolling) */
+.dd-bar{height:auto;flex-wrap:wrap;padding:10px 16px 0;gap:0 12px}
+.dd-brand span{display:block;font-size:16px}
+.dd-brand svg{width:30px;height:30px}
+.dd-nav{order:3;flex-basis:100%;justify-content:space-between;overflow:visible}
+.dd-nl{flex:1 1 0;height:48px;padding:0 4px;font-size:13px;justify-content:center;gap:5px;letter-spacing:0}
+.dd-nl .dd-n{display:none}
+.dd-nl[aria-current="page"]::after{left:8px;right:8px}
 .phase-grid{grid-template-columns:1fr !important}
 .heroes-grid{grid-template-columns:repeat(2,1fr) !important;gap:12px !important}
 .uni-grid{gap:10px !important}
 .uni-grid button{font-size:16px !important;padding:8px !important}
+}
+@media (max-width:480px){
+.dd-nl{font-size:12px;padding:0 2px;gap:4px}
+.dd-nl svg{width:12px;height:12px}
+.dd-brand{gap:8px}
+.dd-brand span{font-size:14px}
 }
